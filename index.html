@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Use NOVA's free online Age Calculator, Date Calculator and Unit Converter. Calculate your age, find the time between dates and convert measurements instantly. No registration required.">
+  <meta name="theme-color" content="#101b43">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NOVA">
+  <meta property="og:title" content="Free Online Calculators & Unit Converter | NOVA">
+  <meta property="og:description" content="Calculate your age, work with dates and convert measurements with NOVA's free online tools.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free Online Calculators & Unit Converter | NOVA">
+  <meta name="twitter:description" content="Free online age, date and unit calculators. Fast, simple and easy to use.">
+  <title>Free Online Calculators &amp; Unit Converter | NOVA</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "NOVA",
+    "description": "Free online age calculator, date calculator and unit converter.",
+    "inLanguage": "en"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "NOVA Online Calculators",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Free browser-based tools for unit conversion, age calculation and date calculations.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="NOVA home"><span class="brand-mark">N</span><span>NOVA</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a class="nav-link active" href="#converters">Converters</a>
+      <a class="nav-link" href="#why">Why NOVA</a>
+      <a class="nav-link" href="#faq">FAQ</a>
+      <a class="nav-link" href="#about">About</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">☾</button>
+  </header>
+
+  <main id="home">
+    <div id="main-content" tabindex="-1"></div>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse"></span> FAST · FREE · ONLINE</span>
+        <h1>Free online calculators<br><span>and unit converter.</span></h1>
+        <p>Use the NOVA Unit Converter, Age Calculator and Date Calculator to solve everyday calculations in seconds. Free to use, with no account required.</p>
+        <div class="hero-search">
+          <span aria-hidden="true">⌕</span>
+          <input id="toolSearch" type="search" placeholder="Search for a converter..." aria-label="Search converters">
+          <a href="#converters" class="search-button">Explore tools</a>
+        </div>
+        <div class="hero-note"><span>✓</span> No sign-up required <span>✓</span> Works on every device</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-tile tile-cal">▦</div>
+        <div class="floating-tile tile-date">▣</div>
+        <div class="floating-tile tile-scale">⚖</div>
+        <div class="nova-orb"><span>N</span></div>
+        <div class="floating-tile tile-refresh">↻</div>
+      </div>
+    </section>
+
+    <section class="tools-section section-wrap" id="converters">
+      <div class="section-heading">
+        <div><span class="section-kicker">YOUR EVERYDAY TOOLKIT</span><h2>Free online calculators and converters</h2></div>
+        <span class="tool-count">3 useful tools · Always free</span>
+      </div>
+      <div class="tool-grid" id="toolGrid">
+        <article class="tool-card unit-card" data-search="unit length weight mass temperature area volume speed time">
+          <div class="card-top"><div class="tool-icon blue">↔</div><span class="popular">✦ Popular</span></div>
+          <h3>Unit Converter</h3><p>Convert length, weight, temperature, area, volume, speed and time.</p>
+          <a href="#unit-tool" class="card-action blue-action">Start converting <span>→</span></a>
+          <div class="card-decoration"><span>cm</span><b>⇄</b><span>m</span></div>
+        </article>
+        <article class="tool-card age-card" data-search="age birthday years months weeks days">
+          <div class="card-top"><div class="tool-icon green">♙</div><span class="card-label">AGE & BIRTHDAY</span></div>
+          <h3>Age Calculator</h3><p>Find your exact age in years, months, days and more.</p>
+          <a href="#age-tool" class="card-action green-action">Calculate age <span>→</span></a>
+          <div class="card-decoration calendar-decoration"><span>▦</span><b>◷</b></div>
+        </article>
+        <article class="tool-card date-card" data-search="date difference add subtract days calendar">
+          <div class="card-top"><div class="tool-icon purple">▦</div><span class="card-label">DATE & TIME</span></div>
+          <h3>Date Calculator</h3><p>Calculate the time between dates or add and subtract days.</p>
+          <a href="#date-tool" class="card-action purple-action">Calculate dates <span>→</span></a>
+          <div class="card-decoration date-decoration"><span>▣</span><b>→</b><span>▣</span></div>
+        </article>
+      </div>
+      <p id="noResults" class="no-results" hidden>No matching tools found. Try another search.</p>
+    </section>
+
+    <section class="workspace section-wrap" id="unit-tool">
+      <div class="section-heading">
+        <div><span class="section-kicker">CONVERT WITH CONFIDENCE</span><h2>Free unit converter</h2><p class="section-subtitle">Convert length, weight, temperature, area, volume, speed and time. Choose a category, enter a value and get your result instantly.</p></div>
+      </div>
+      <div class="converter-panel">
+        <div class="category-list" id="categoryList" aria-label="Unit categories">
+          <button class="category-button selected" data-category="length">↔ <span>Length</span></button>
+          <button class="category-button" data-category="weight">◈ <span>Weight</span></button>
+          <button class="category-button" data-category="temperature">♨ <span>Temperature</span></button>
+          <button class="category-button" data-category="area">▧ <span>Area</span></button>
+          <button class="category-button" data-category="volume">◉ <span>Volume</span></button>
+          <button class="category-button" data-category="speed">➤ <span>Speed</span></button>
+          <button class="category-button" data-category="time">◷ <span>Time</span></button>
+        </div>
+        <div class="converter-fields">
+          <div class="conversion-field">
+            <label for="fromValue">From</label>
+            <input id="fromValue" type="number" value="1" step="any">
+            <select id="fromUnit" aria-label="Convert from unit"></select>
+          </div>
+          <button class="swap-button" id="swapUnits" aria-label="Swap units">⇄</button>
+          <div class="conversion-field">
+            <label for="toValue">To</label>
+            <input id="toValue" type="text" value="0.001" readonly>
+            <select id="toUnit" aria-label="Convert to unit"></select>
+          </div>
+          <div class="result-line"><span>Result</span><strong id="resultText">1 Meter = 0.001 Kilometer</strong><button id="copyResult" class="copy-button">Copy</button></div>
+        </div>
+      </div>
+      <div class="seo-copy">
+        <h3>How to use the NOVA unit converter</h3>
+        <p>Select one of the seven measurement categories, enter the number you want to convert, then choose the starting and target units. NOVA updates the result automatically. Use the swap control to reverse the conversion or copy the result when you are ready.</p>
+        <p>Available categories include length (meters, kilometers, centimeters and more), weight, temperature, area, volume, speed and time. The converter performs calculations in your browser and does not require an account.</p>
+      </div>
+    </section>
+
+    <section class="workspace section-wrap" id="age-tool">
+      <div class="section-heading"><div><span class="section-kicker">MAKE EVERY YEAR COUNT</span><h2>Free age calculator</h2><p class="section-subtitle">Calculate your age in years, months and days from your date of birth.</p></div></div>
+      <div class="simple-panel">
+        <div class="form-grid">
+          <div class="form-control"><label for="birthDate">Date of birth</label><input id="birthDate" type="date"></div>
+          <div class="form-control"><label for="ageAsOf">Calculate age on</label><input id="ageAsOf" type="date"></div>
+        </div>
+        <button class="primary-button" id="calculateAge">Calculate age <span>→</span></button>
+        <div class="output-box" id="ageOutput" aria-live="polite">Your age result will appear here.</div>
+      </div>
+      <div class="seo-copy">
+        <h3>How the age calculator works</h3>
+        <p>Enter your date of birth and choose the date you want to calculate your age on. The calculator returns your age in calendar years, months and days, along with the total number of days and an approximate number of weeks.</p>
+        <p>You can use a past or future calculation date, as long as it is not earlier than your date of birth. Your entries are processed locally in your browser.</p>
+      </div>
+    </section>
+
+    <section class="workspace section-wrap" id="date-tool">
+      <div class="section-heading"><div><span class="section-kicker">DATES MADE SIMPLE</span><h2>Free date calculator</h2><p class="section-subtitle">Calculate the number of days between two dates, or find a date by adding or subtracting days.</p></div></div>
+      <div class="simple-panel">
+        <div class="mode-tabs"><button class="mode-tab active" data-mode="difference">Date difference</button><button class="mode-tab" data-mode="add">Add / subtract days</button></div>
+        <div id="differenceMode">
+          <div class="form-grid">
+            <div class="form-control"><label for="dateStart">Start date</label><input id="dateStart" type="date"></div>
+            <div class="form-control"><label for="dateEnd">End date</label><input id="dateEnd" type="date"></div>
+          </div>
+          <button class="primary-button" id="calculateDifference">Calculate difference <span>→</span></button>
+          <div class="output-box" id="differenceOutput" aria-live="polite">Your date difference will appear here.</div>
+        </div>
+        <div id="addMode" hidden>
+          <div class="form-grid three-cols">
+            <div class="form-control"><label for="baseDate">Start date</label><input id="baseDate" type="date"></div>
+            <div class="form-control"><label for="dayCount">Number of days</label><input id="dayCount" type="number" min="0" value="30"></div>
+            <div class="form-control"><label for="dateOperation">Operation</label><select id="dateOperation"><option value="add">Add days</option><option value="subtract">Subtract days</option></select></div>
+          </div>
+          <button class="primary-button" id="calculateAddDate">Calculate new date <span>→</span></button>
+          <div class="output-box" id="addOutput" aria-live="polite">Your calculated date will appear here.</div>
+        </div>
+      </div>
+      <div class="seo-copy">
+        <h3>Calculate date differences and add days</h3>
+        <p>Choose Date difference to count the calendar days between a start date and an end date. Choose Add / subtract days to calculate a new date from a starting date and a number of days.</p>
+        <p>Date calculations can help with planning trips, tracking project timelines, counting down to events and checking deadlines. The date calculator works directly in your browser.</p>
+      </div>
+    </section>
+
+    <section class="why-section" id="why"><div class="section-wrap">
+      <div class="section-heading"><div><span class="section-kicker">THE NOVA DIFFERENCE</span><h2>Why choose <span class="gradient-text">NOVA?</span></h2></div></div>
+      <div class="benefit-grid">
+        <div class="benefit"><span class="benefit-icon">ϟ</span><div><h3>Lightning fast</h3><p>Get answers in an instant.</p></div></div>
+        <div class="benefit"><span class="benefit-icon green-benefit">✓</span><div><h3>100% free</h3><p>No hidden fees or sign-up.</p></div></div>
+        <div class="benefit"><span class="benefit-icon">▣</span><div><h3>Mobile friendly</h3><p>Works on all your devices.</p></div></div>
+        <div class="benefit"><span class="benefit-icon">◎</span><div><h3>Simple by design</h3><p>Useful tools without clutter.</p></div></div>
+      </div>
+    </div></section>
+
+    <section class="faq-section section-wrap" id="faq"><span class="section-kicker">GOOD TO KNOW</span><h2>Frequently asked questions</h2>
+      <details><summary>Are NOVA calculators and converters free?</summary><p>Yes. The Unit Converter, Age Calculator and Date Calculator are free to use. No account or registration is required.</p></details>
+      <details><summary>Which units can I convert with NOVA?</summary><p>The unit converter includes seven categories: length, weight, temperature, area, volume, speed and time. Each category includes several commonly used units.</p></details>
+      <details><summary>How do I calculate my exact age?</summary><p>Enter your date of birth, choose the calculation date and select Calculate age. NOVA displays your age in years, months and days, plus the total number of days.</p></details>
+      <details><summary>Can I calculate the days between two dates?</summary><p>Yes. Open the Date Calculator, select Date difference, enter the start and end dates, and select Calculate difference.</p></details>
+      <details><summary>Can I add or subtract days from a date?</summary><p>Yes. In the Date Calculator, choose Add / subtract days, enter a starting date and the number of days, then select the operation.</p></details>
+      <details><summary>Does NOVA work on phones and tablets?</summary><p>Yes. The website layout is responsive and adapts to mobile phones, tablets and desktop screens.</p></details>
+      <details><summary>Are my calculator entries sent to a server?</summary><p>The calculations in this version run in your browser. The calculator values are not sent to a NOVA calculation server.</p></details>
+    </section>
+    <section class="about-strip section-wrap" id="about"><div><span class="section-kicker">SMART TOOLS. SMARTER YOU.</span><h2>Meet NOVA.</h2><p>NOVA is a growing collection of straightforward online tools designed to make everyday calculations easier. Start with unit conversions, age calculations and date calculations — all in one place.</p></div><a class="primary-button" href="#converters">Explore converters →</a></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">N</span><span>NOVA</span></a><span>Smart tools. Smarter you.</span><div><a href="#converters">Converters</a><a href="#faq">FAQ</a><a href="#about">About</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></div><small>© <span id="year"></span> NOVA. All rights reserved.</small></footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
